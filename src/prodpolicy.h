@@ -29,7 +29,6 @@ static const wchar_t * const ProductPolicy = L"ProductPolicy";
 #define X3  "   "
 #define X6  "      "
 #define EOL "\r\n"
-#define len(x) (sizeof(x) / sizeof((x)[0]))
 #define PRINTLN(stream, eol, fmt, ...) do { \
     fprintf(stream, fmt, ##__VA_ARGS__);    \
     fprintf(stream, eol ? EOL : "");        \
